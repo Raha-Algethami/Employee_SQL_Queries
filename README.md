@@ -32,3 +32,9 @@ The script will create the `emp` table, insert the sample employee records, and 
 EmployeeSQLQueries/
 ├── queries.sql
 └── README.md
+```
+# Author
+
+**Raha Algethami**
+Computer Engineering Student    
+Saudi Arabia
